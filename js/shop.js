@@ -223,6 +223,7 @@ function formatCartMessage() {
 
     return lines.join('\n');
 }
+
 function renderProductCard(product) {
     let priceDisplay = '';
     if (product.sizes && product.sizes.length > 0) {
@@ -260,6 +261,7 @@ function renderProductCard(product) {
         </div>
     </div>`;
 }
+
 // Render Products
 function renderProducts(category = 'todos', searchTerm = '') {
     const grid = document.getElementById('productsGrid');
@@ -513,8 +515,16 @@ function removeItem(itemId) {
 
 // Toggle Cart
 function toggleCart() {
-    document.getElementById('cartSidebar').classList.toggle('open');
+    const sidebar = document.getElementById('cartSidebar');
+    const isOpen = sidebar.classList.toggle('open');
+    sidebar.setAttribute('aria-hidden', String(!isOpen));
 }
+
+document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const sidebar = document.getElementById('cartSidebar');
+    if (sidebar && sidebar.classList.contains('open')) toggleCart();
+});
 
 function checkoutWhatsApp() {
     if (cart.length === 0) {
