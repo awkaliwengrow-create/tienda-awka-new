@@ -334,6 +334,8 @@ function writeJson(filePath, data) {
   fs.writeFileSync(filePath, `${JSON.stringify(data, null, 2)}\n`, 'utf8');
 }
 
+const { buildServerCatalog } = require('./build-server-catalog');
+
 function buildProductsScript(products) {
   return `// Archivo generado desde Google Sheets. No editar a mano.\nconst products = ${JSON.stringify(products, null, 2)};\n\nfunction getCategoryName(category) {\n    const names = {\n        'fertilizantes': 'Fertilizantes/Nutrientes',\n        'plaguicidas': 'Plaguicidas/Insecticidas',\n        'herramientas': 'Herramientas',\n        'macetas': 'Macetas',\n        'parafernalia': 'Parafernalia',\n        'papeles': 'Papeles',\n        'filtros': 'Filtros',\n        'sin-definir': 'Sin Definir'\n    };\n    return names[category] || category;\n}\n\nfunction getFeaturedProducts() {\n    return products.filter(p => p.featured === true);\n}\n\nfunction getOfferProducts() {\n    return products.filter(p => p.offer === true);\n}\n\nfunction getProductsByCategory(category) {\n    return products.filter(p => p.category === category);\n}\n\nfunction getProductById(id) {\n    return products.find(p => p.id === id);\n}\n`;
 }
@@ -366,6 +368,7 @@ async function main() {
 
   if (args.writeProducts) {
     fs.writeFileSync(path.join(ROOT, 'js', 'products.js'), buildProductsScript(products), 'utf8');
+    writeJson(path.join(ROOT, 'api', '_lib', 'catalog.generated.json'), buildServerCatalog(products));
   }
 
   if (args.writeRewards) {
@@ -378,7 +381,7 @@ async function main() {
   console.log(`Snapshot recompensas: ${rewardsSnapshotPath}`);
   console.log(`Preview products.js: ${productsPreviewPath}`);
   if (args.writeProducts) {
-    console.log('products.js fue actualizado desde Google Sheets.');
+    console.log('products.js y api/_lib/catalog.generated.json fueron actualizados desde Google Sheets.');
   }
   if (args.writeRewards) {
     console.log(`reward-catalog.generated.json fue actualizado: ${rewardCatalogPath}`);

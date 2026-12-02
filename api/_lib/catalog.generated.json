@@ -1,0 +1,1947 @@
+{
+  "1": {
+    "name": "Tree Mix N",
+    "sizes": [
+      {
+        "size": "45ml",
+        "price": 5300
+      },
+      {
+        "size": "200ml",
+        "price": 12200
+      }
+    ]
+  },
+  "2": {
+    "name": "Tree Mix F",
+    "sizes": [
+      {
+        "size": "45ml",
+        "price": 5800
+      },
+      {
+        "size": "200ml",
+        "price": 15900
+      },
+      {
+        "size": "500ml",
+        "price": 26500
+      }
+    ]
+  },
+  "3": {
+    "name": "Tree Mix Candy",
+    "sizes": [
+      {
+        "size": "45ml",
+        "price": 4800
+      },
+      {
+        "size": "200ml",
+        "price": 9600
+      },
+      {
+        "size": "500ml",
+        "price": 34600
+      }
+    ]
+  },
+  "4": {
+    "name": "Tree Mix Pro",
+    "sizes": [
+      {
+        "size": "45ml",
+        "price": 6900
+      },
+      {
+        "size": "200ml",
+        "price": 17000
+      }
+    ]
+  },
+  "5": {
+    "name": "Tree Mix Mico",
+    "sizes": [
+      {
+        "size": "45ml",
+        "price": 7600
+      },
+      {
+        "size": "200ml",
+        "price": 14400
+      }
+    ]
+  },
+  "6": {
+    "name": "Tree Mix A",
+    "sizes": [
+      {
+        "size": "45ml",
+        "price": 5800
+      },
+      {
+        "size": "200ml",
+        "price": 15900
+      }
+    ]
+  },
+  "7": {
+    "name": "Kill Mix",
+    "sizes": [
+      {
+        "size": "45ml",
+        "price": 6900
+      },
+      {
+        "size": "200ml",
+        "price": 23300
+      }
+    ]
+  },
+  "8": {
+    "name": "Zym",
+    "sizes": [
+      {
+        "size": "45ml",
+        "price": 10100
+      },
+      {
+        "size": "200ml",
+        "price": 26500
+      }
+    ]
+  },
+  "9": {
+    "name": "Biocann",
+    "sizes": [
+      {
+        "size": "45ml",
+        "price": 3400
+      },
+      {
+        "size": "200ml",
+        "price": 17100
+      },
+      {
+        "size": "500ml",
+        "price": 39100
+      }
+    ]
+  },
+  "10": {
+    "name": "Dynamite 2.0",
+    "sizes": [
+      {
+        "size": "200ml",
+        "price": 17500
+      }
+    ]
+  },
+  "11": {
+    "name": "Dynamite 2.0 Orgánico",
+    "sizes": [
+      {
+        "size": "200ml",
+        "price": 17500
+      }
+    ]
+  },
+  "12": {
+    "name": "Nitro Monstruoso",
+    "sizes": [
+      {
+        "size": "200ml",
+        "price": 16500
+      }
+    ]
+  },
+  "13": {
+    "name": "Nitro Monstruoso Orgánico",
+    "sizes": [
+      {
+        "size": "200ml",
+        "price": 16500
+      }
+    ]
+  },
+  "14": {
+    "name": "Sugar Candy",
+    "sizes": [
+      {
+        "size": "200ml",
+        "price": 16500
+      }
+    ]
+  },
+  "15": {
+    "name": "Algafishum Nodosum",
+    "sizes": [
+      {
+        "size": "200ml",
+        "price": 17000
+      }
+    ]
+  },
+  "16": {
+    "name": "pH- Mantra",
+    "sizes": [
+      {
+        "size": "200ml",
+        "price": 15800
+      }
+    ]
+  },
+  "17": {
+    "name": "Flor de Auto",
+    "sizes": [
+      {
+        "size": "200ml",
+        "price": 11400
+      }
+    ]
+  },
+  "18": {
+    "name": "Toque Final",
+    "sizes": [
+      {
+        "size": "200ml",
+        "price": 15700
+      }
+    ]
+  },
+  "19": {
+    "name": "Leche de Hueso",
+    "sizes": [
+      {
+        "size": "200ml",
+        "price": 12500
+      }
+    ]
+  },
+  "20": {
+    "name": "Amazonia",
+    "sizes": [
+      {
+        "size": "150gr",
+        "price": 16400
+      },
+      {
+        "size": "300gr",
+        "price": 30800
+      }
+    ]
+  },
+  "21": {
+    "name": "Oro Negro",
+    "sizes": [
+      {
+        "size": "500ml",
+        "price": 17100
+      },
+      {
+        "size": "100ml",
+        "price": 5800
+      },
+      {
+        "size": "2lts",
+        "price": 41800
+      }
+    ]
+  },
+  "22": {
+    "name": "Flora Booster",
+    "sizes": [
+      {
+        "size": "100ml",
+        "price": 5800
+      },
+      {
+        "size": "500ml",
+        "price": 16800
+      }
+    ]
+  },
+  "23": {
+    "name": "Trico+",
+    "sizes": [
+      {
+        "size": "150gr",
+        "price": 7600
+      },
+      {
+        "size": "250gr",
+        "price": 14400
+      }
+    ]
+  },
+  "25": {
+    "name": "pH- Namaste",
+    "sizes": [
+      {
+        "size": "100ml",
+        "price": 6100
+      },
+      {
+        "size": "500ml",
+        "price": 17600
+      }
+    ]
+  },
+  "26": {
+    "name": "Clonaste",
+    "sizes": [
+      {
+        "size": "30cc",
+        "price": 12700
+      }
+    ]
+  },
+  "27": {
+    "name": "Bio Protect",
+    "sizes": [
+      {
+        "size": "100ml",
+        "price": 14900
+      }
+    ]
+  },
+  "28": {
+    "name": "Top Veg",
+    "sizes": [
+      {
+        "size": "250ml",
+        "price": 9600
+      },
+      {
+        "size": "1lts",
+        "price": 26300
+      }
+    ]
+  },
+  "29": {
+    "name": "Top Bloom",
+    "sizes": [
+      {
+        "size": "250ml",
+        "price": 9800
+      },
+      {
+        "size": "1lts",
+        "price": 22300
+      }
+    ]
+  },
+  "30": {
+    "name": "Top Deeper",
+    "sizes": [
+      {
+        "size": "100ml",
+        "price": 5800
+      },
+      {
+        "size": "250ml",
+        "price": 11900
+      }
+    ]
+  },
+  "31": {
+    "name": "Top Barrier",
+    "sizes": [
+      {
+        "size": "100ml",
+        "price": 8500
+      }
+    ]
+  },
+  "32": {
+    "name": "Top Candy",
+    "sizes": [
+      {
+        "size": "250ml",
+        "price": 9600
+      }
+    ]
+  },
+  "33": {
+    "name": "Top Auto",
+    "sizes": [
+      {
+        "size": "250ml",
+        "price": 15400
+      }
+    ]
+  },
+  "34": {
+    "name": "Top Bud",
+    "sizes": [
+      {
+        "size": "100ml",
+        "price": 26500
+      }
+    ]
+  },
+  "35": {
+    "name": "Big One",
+    "sizes": [
+      {
+        "size": "100ml",
+        "price": 17500
+      }
+    ]
+  },
+  "36": {
+    "name": "Mamboreta Z",
+    "sizes": [
+      {
+        "size": "30cc",
+        "price": 11600
+      }
+    ]
+  },
+  "37": {
+    "name": "Mamboreta D",
+    "sizes": [
+      {
+        "size": "30cc",
+        "price": 10100
+      }
+    ]
+  },
+  "38": {
+    "name": "Hervicida G",
+    "sizes": [
+      {
+        "size": "100cc",
+        "price": 11600
+      }
+    ]
+  },
+  "39": {
+    "name": "Bolita",
+    "sizes": [
+      {
+        "size": "100gr",
+        "price": 10800
+      }
+    ]
+  },
+  "40": {
+    "name": "Mamboreta M",
+    "sizes": [
+      {
+        "size": "250cc",
+        "price": 10600
+      },
+      {
+        "size": "100cc",
+        "price": 16400
+      }
+    ]
+  },
+  "41": {
+    "name": "Foli",
+    "sizes": [
+      {
+        "size": "30cc",
+        "price": 21000
+      }
+    ]
+  },
+  "42": {
+    "name": "Aba",
+    "sizes": [
+      {
+        "size": "30cc",
+        "price": 15600
+      }
+    ]
+  },
+  "43": {
+    "name": "B+R",
+    "sizes": [
+      {
+        "size": "100gr",
+        "price": 8500
+      },
+      {
+        "size": "200gr",
+        "price": 14400
+      }
+    ]
+  },
+  "44": {
+    "name": "Mamboreta H",
+    "sizes": [
+      {
+        "size": "30cc",
+        "price": 9600
+      }
+    ]
+  },
+  "45": {
+    "name": "Oil 85",
+    "sizes": [
+      {
+        "size": "100cc",
+        "price": 12400
+      }
+    ]
+  },
+  "46": {
+    "name": "Confi",
+    "sizes": [
+      {
+        "size": "30cc",
+        "price": 16200
+      }
+    ]
+  },
+  "47": {
+    "name": "Mamboreta K",
+    "sizes": [
+      {
+        "size": "30cc",
+        "price": 20400
+      }
+    ]
+  },
+  "48": {
+    "name": "Kaput",
+    "sizes": [
+      {
+        "size": "60ml",
+        "price": 6100
+      },
+      {
+        "size": "100ml",
+        "price": 6800
+      }
+    ]
+  },
+  "49": {
+    "name": "Mirex Hormiguicida",
+    "sizes": [
+      {
+        "size": "100gr",
+        "price": 3400
+      },
+      {
+        "size": "200gr",
+        "price": 5800
+      }
+    ]
+  },
+  "50": {
+    "name": "Grillo",
+    "sizes": [
+      {
+        "size": "200gr",
+        "price": 18100
+      }
+    ]
+  },
+  "51": {
+    "name": "A Trapa",
+    "sizes": [
+      {
+        "size": "30cc",
+        "price": 15900
+      }
+    ]
+  },
+  "52": {
+    "name": "Hormiga Cortadora Cebo",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3000
+      }
+    ]
+  },
+  "53": {
+    "name": "Jabón Potásico Neem Canela",
+    "sizes": [
+      {
+        "size": "100ml",
+        "price": 8700
+      },
+      {
+        "size": "250ml",
+        "price": 15000
+      },
+      {
+        "size": "500ml",
+        "price": 28400
+      }
+    ]
+  },
+  "54": {
+    "name": "Paraiso",
+    "sizes": [
+      {
+        "size": "100ml",
+        "price": 7000
+      }
+    ]
+  },
+  "55": {
+    "name": "Trichoderma",
+    "sizes": [
+      {
+        "size": "30ml",
+        "price": 8000
+      }
+    ]
+  },
+  "56": {
+    "name": "Control Plaga Suelo",
+    "sizes": [
+      {
+        "size": "100ml",
+        "price": 3600
+      }
+    ]
+  },
+  "57": {
+    "name": "Cactus y Suculentas",
+    "sizes": [
+      {
+        "size": "100ml",
+        "price": 2500
+      }
+    ]
+  },
+  "58": {
+    "name": "Mosca Blanca",
+    "sizes": [
+      {
+        "size": "30ml",
+        "price": 3200
+      }
+    ]
+  },
+  "59": {
+    "name": "Arañuela",
+    "sizes": [
+      {
+        "size": "30ml",
+        "price": 3000
+      }
+    ]
+  },
+  "60": {
+    "name": "Humus Lombriz Californiana",
+    "sizes": [
+      {
+        "size": "250ml",
+        "price": 6900
+      }
+    ]
+  },
+  "61": {
+    "name": "Fixa MZN",
+    "sizes": [
+      {
+        "size": "30ml",
+        "price": 10300
+      }
+    ]
+  },
+  "62": {
+    "name": "Acrecio",
+    "sizes": [
+      {
+        "size": "200gr",
+        "price": 13800
+      }
+    ]
+  },
+  "63": {
+    "name": "Glacoxan",
+    "sizes": [
+      {
+        "size": "100ml",
+        "price": 4100
+      }
+    ]
+  },
+  "64": {
+    "name": "hormiguicida liquido",
+    "sizes": [
+      {
+        "size": "100ml",
+        "price": 17200
+      }
+    ]
+  },
+  "65": {
+    "name": "Hormiguicida",
+    "sizes": [
+      {
+        "size": "500ml",
+        "price": 4100
+      }
+    ]
+  },
+  "66": {
+    "name": "Trips",
+    "sizes": [
+      {
+        "size": "100ml",
+        "price": 4100
+      }
+    ]
+  },
+  "67": {
+    "name": "Diatomea Green Leaf",
+    "sizes": [
+      {
+        "size": "250gr",
+        "price": 5500
+      }
+    ]
+  },
+  "68": {
+    "name": "Diatomea La Pota",
+    "sizes": [
+      {
+        "size": "150gr",
+        "price": 4800
+      },
+      {
+        "size": "500gr",
+        "price": 8500
+      }
+    ]
+  },
+  "71": {
+    "name": "Tijera Negra Mango Corto",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3200
+      }
+    ]
+  },
+  "72": {
+    "name": "Tijera Negra Mango Largo",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3700
+      }
+    ]
+  },
+  "73": {
+    "name": "Tijera Cosecha Blister",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 4800
+      }
+    ]
+  },
+  "74": {
+    "name": "Tijera con Ojal",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 4300
+      }
+    ]
+  },
+  "75": {
+    "name": "Integra Boost 55%",
+    "sizes": [
+      {
+        "size": "4g",
+        "price": 6600
+      }
+    ]
+  },
+  "76": {
+    "name": "Integra Boost 62%",
+    "sizes": [
+      {
+        "size": "8g",
+        "price": 8500
+      }
+    ]
+  },
+  "77": {
+    "name": "Checkpoint",
+    "sizes": [
+      {
+        "size": "15gr",
+        "price": 5100
+      },
+      {
+        "size": "25gr",
+        "price": 6100
+      }
+    ]
+  },
+  "78": {
+    "name": "Buffer pH 4.01",
+    "sizes": [
+      {
+        "size": "50ml",
+        "price": 5800
+      }
+    ]
+  },
+  "79": {
+    "name": "Buffer pH 6.86",
+    "sizes": [
+      {
+        "size": "50ml",
+        "price": 5800
+      }
+    ]
+  },
+  "80": {
+    "name": "Buffer pH 9.18",
+    "sizes": [
+      {
+        "size": "50ml",
+        "price": 5800
+      }
+    ]
+  },
+  "81": {
+    "name": "Jabón para Electrodos",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 6300
+      }
+    ]
+  },
+  "82": {
+    "name": "Multi Spray Giber",
+    "sizes": [
+      {
+        "size": "1lt",
+        "price": 38200
+      },
+      {
+        "size": "5lt",
+        "price": 102900
+      },
+      {
+        "size": "7lt",
+        "price": 107100
+      }
+    ]
+  },
+  "83": {
+    "name": "Giber Blanco",
+    "sizes": [
+      {
+        "size": "1/2lt",
+        "price": 6900
+      },
+      {
+        "size": "1lt",
+        "price": 8000
+      }
+    ]
+  },
+  "84": {
+    "name": "Pulverizador Transparente",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 0
+      }
+    ]
+  },
+  "85": {
+    "name": "Mad Rocket",
+    "sizes": [
+      {
+        "size": "5lts",
+        "price": 6300
+      },
+      {
+        "size": "10lts",
+        "price": 8500
+      },
+      {
+        "size": "16lts",
+        "price": 11600
+      },
+      {
+        "size": "25lts",
+        "price": 19100
+      }
+    ]
+  },
+  "86": {
+    "name": "Maceta Soplada",
+    "sizes": [
+      {
+        "size": "250ml",
+        "price": 300
+      },
+      {
+        "size": "500ml",
+        "price": 300
+      },
+      {
+        "size": "1lt",
+        "price": 400
+      },
+      {
+        "size": "3lt",
+        "price": 600
+      },
+      {
+        "size": "5lt",
+        "price": 800
+      },
+      {
+        "size": "7lt",
+        "price": 1200
+      },
+      {
+        "size": "10lt",
+        "price": 1500
+      },
+      {
+        "size": "15lt",
+        "price": 1900
+      },
+      {
+        "size": "20lt",
+        "price": 3700
+      },
+      {
+        "size": "30lt",
+        "price": 5800
+      }
+    ]
+  },
+  "87": {
+    "name": "Maceta Geotextil",
+    "sizes": [
+      {
+        "size": "4lt",
+        "price": 2500
+      },
+      {
+        "size": "5lt",
+        "price": 2900
+      },
+      {
+        "size": "10lt",
+        "price": 5500
+      },
+      {
+        "size": "12,5lt",
+        "price": 6300
+      },
+      {
+        "size": "24lt",
+        "price": 7400
+      },
+      {
+        "size": "25lt",
+        "price": 12700
+      },
+      {
+        "size": "30lt",
+        "price": 17000
+      },
+      {
+        "size": "40lt",
+        "price": 15900
+      },
+      {
+        "size": "80lt",
+        "price": 19100
+      },
+      {
+        "size": "100lt",
+        "price": 20200
+      },
+      {
+        "size": "200lt",
+        "price": 23300
+      }
+    ]
+  },
+  "88": {
+    "name": "Pipa Metal",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 0
+      }
+    ]
+  },
+  "89": {
+    "name": "Pipa Madera",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 0
+      }
+    ]
+  },
+  "90": {
+    "name": "Turbina",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 8000
+      }
+    ]
+  },
+  "91": {
+    "name": "Bong",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 26500
+      }
+    ]
+  },
+  "92": {
+    "name": "Otros Accesorios",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 2100
+      }
+    ]
+  },
+  "93": {
+    "name": "Picador Acero",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 0
+      }
+    ]
+  },
+  "94": {
+    "name": "Picador Acrílico",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 4800
+      }
+    ]
+  },
+  "95": {
+    "name": "Picador Metal",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 0
+      }
+    ]
+  },
+  "96": {
+    "name": "Picador Madera",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 0
+      }
+    ]
+  },
+  "97": {
+    "name": "Picador Cerámica",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 0
+      }
+    ]
+  },
+  "98": {
+    "name": "Tips",
+    "sizes": [
+      {
+        "size": "x50",
+        "price": 1600
+      }
+    ]
+  },
+  "99": {
+    "name": "Filtros Cónicos",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "100": {
+    "name": "Pre-rolled",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 0
+      }
+    ]
+  },
+  "101": {
+    "name": "Filtro Vidrio",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "102": {
+    "name": "Filtito",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "103": {
+    "name": "Cerrito",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 7200
+      }
+    ]
+  },
+  "104": {
+    "name": "Sayri",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 6900
+      }
+    ]
+  },
+  "105": {
+    "name": "jabon potasico La Pota",
+    "sizes": [
+      {
+        "size": "100gr",
+        "price": 4000
+      },
+      {
+        "size": "250gr",
+        "price": 4700
+      }
+    ]
+  },
+  "106": {
+    "name": "jabon potasico canela y neem La Pota",
+    "sizes": [
+      {
+        "size": "500gr",
+        "price": 4000
+      },
+      {
+        "size": "150gr",
+        "price": 7000
+      }
+    ]
+  },
+  "135": {
+    "name": "Zeus Celulosa",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "137": {
+    "name": "Zeus Celulosa Más Ancha",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 2700
+      }
+    ]
+  },
+  "138": {
+    "name": "Zeus Celulosa Azul",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "139": {
+    "name": "Zeus Celulosa Verde",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "140": {
+    "name": "Zeus Celulosa Rojo",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "141": {
+    "name": "Zeus Celulosa Naranja",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "142": {
+    "name": "Zeus Dorado",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1000
+      }
+    ]
+  },
+  "143": {
+    "name": "Zeus Pink",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1200
+      }
+    ]
+  },
+  "144": {
+    "name": "Zeus Green",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1200
+      }
+    ]
+  },
+  "145": {
+    "name": "Zeus con Chalas",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1200
+      }
+    ]
+  },
+  "146": {
+    "name": "Zeus Estuche",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 8500
+      }
+    ]
+  },
+  "147": {
+    "name": "Zeus Estuche Negro",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 5800
+      }
+    ]
+  },
+  "148": {
+    "name": "Zeus Armador Metal",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 6900
+      }
+    ]
+  },
+  "149": {
+    "name": "Zeus Armador Acrílico",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3200
+      }
+    ]
+  },
+  "150": {
+    "name": "Zeus Armador Automático",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 7400
+      }
+    ]
+  },
+  "1105": {
+    "name": "silver kings",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 2300
+      }
+    ]
+  },
+  "1106": {
+    "name": "Silver",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "1107": {
+    "name": "Unbleached",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "1108": {
+    "name": "Celulosa",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3100
+      }
+    ]
+  },
+  "1109": {
+    "name": "Unbleached Kings",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 2700
+      }
+    ]
+  },
+  "1110": {
+    "name": "Sabor Coco",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1900
+      }
+    ]
+  },
+  "1111": {
+    "name": "Celulosa king",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3800
+      }
+    ]
+  },
+  "1112": {
+    "name": "Celulosa 420",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 6900
+      }
+    ]
+  },
+  "1113": {
+    "name": "Sabor Banana",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1900
+      }
+    ]
+  },
+  "1114": {
+    "name": "Sabor Grape",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1900
+      }
+    ]
+  },
+  "1115": {
+    "name": "Sabor Blueberry",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1900
+      }
+    ]
+  },
+  "1116": {
+    "name": "Sabor Cherry",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1900
+      }
+    ]
+  },
+  "1117": {
+    "name": "LRC Hemp Wrap Tequila",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3700
+      }
+    ]
+  },
+  "1118": {
+    "name": "LRC Hemp Wrap Mango",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3700
+      }
+    ]
+  },
+  "1119": {
+    "name": "LRC Hemp Wrap Chocolate",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3700
+      }
+    ]
+  },
+  "1120": {
+    "name": "LRC Hemp Wrap Natural",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3700
+      }
+    ]
+  },
+  "1121": {
+    "name": "Sabor Bubblegum",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1900
+      }
+    ]
+  },
+  "1122": {
+    "name": "Sabor Chocolate",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1900
+      }
+    ]
+  },
+  "1123": {
+    "name": "LRC Hemp Wrap Strawberry",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3700
+      }
+    ]
+  },
+  "1124": {
+    "name": "LRC Hemp Wrap Gelato",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3700
+      }
+    ]
+  },
+  "1125": {
+    "name": "LRC Hemp Wrap Gorilla Glue",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3700
+      }
+    ]
+  },
+  "1126": {
+    "name": "LRC Hemp Wrap Tangie",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3700
+      }
+    ]
+  },
+  "1127": {
+    "name": "LRC Hemp Wrap kksh",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3700
+      }
+    ]
+  },
+  "2124": {
+    "name": "Raw Classic",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3400
+      }
+    ]
+  },
+  "2125": {
+    "name": "Raw Black",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3400
+      }
+    ]
+  },
+  "2126": {
+    "name": "Raw Black Organic",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3400
+      }
+    ]
+  },
+  "2127": {
+    "name": "Raw Classic Organic",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3400
+      }
+    ]
+  },
+  "2128": {
+    "name": "Raw Classic KS",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 6600
+      }
+    ]
+  },
+  "2129": {
+    "name": "Raw Classic Organic KS",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 6600
+      }
+    ]
+  },
+  "2130": {
+    "name": "Raw Black KS",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 7200
+      }
+    ]
+  },
+  "2131": {
+    "name": "Raw Black Organic KS",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 7200
+      }
+    ]
+  },
+  "2132": {
+    "name": "Raw artesano",
+    "sizes": [
+      {
+        "size": "Monster",
+        "price": 9000
+      }
+    ]
+  },
+  "2133": {
+    "name": "Raw Cone 05 stage rawket",
+    "sizes": [
+      {
+        "size": "Medium",
+        "price": 15900
+      }
+    ]
+  },
+  "2134": {
+    "name": "Raw Change cone huge",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 61600
+      }
+    ]
+  },
+  "3151": {
+    "name": "Fumanchu Blanco",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1000
+      }
+    ]
+  },
+  "3152": {
+    "name": "Fumanchu Blanco KS",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "3153": {
+    "name": "Fumanchu Sin Blanquear",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1000
+      }
+    ]
+  },
+  "3155": {
+    "name": "Fumanchu Sabor Manzana",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "3156": {
+    "name": "Fumanchu Sabor Naranja",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "3157": {
+    "name": "Fumanchu Sabor Chocolate",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "3158": {
+    "name": "Fumanchu Sabor Grape",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "3159": {
+    "name": "Fumanchu Sabor Vainilla",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1600
+      }
+    ]
+  },
+  "3160": {
+    "name": "Fumanchu Celulosa",
+    "sizes": [
+      {
+        "size": "X200",
+        "price": 1600
+      }
+    ]
+  },
+  "3161": {
+    "name": "Fumanchu Celulosa X200",
+    "sizes": [
+      {
+        "size": "X200",
+        "price": 3400
+      }
+    ]
+  },
+  "4156": {
+    "name": "Tips Silver",
+    "sizes": [
+      {
+        "size": "X50",
+        "price": 1600
+      }
+    ]
+  },
+  "4157": {
+    "name": "Tips Silver Large",
+    "sizes": [
+      {
+        "size": "X50",
+        "price": 1600
+      }
+    ]
+  },
+  "4158": {
+    "name": "Tips Unbleached",
+    "sizes": [
+      {
+        "size": "X50",
+        "price": 1600
+      }
+    ]
+  },
+  "4159": {
+    "name": "Tips Unbleached Large",
+    "sizes": [
+      {
+        "size": "X50",
+        "price": 0
+      }
+    ]
+  },
+  "4161": {
+    "name": "Tips",
+    "sizes": [
+      {
+        "size": "X50",
+        "price": 1600
+      }
+    ]
+  },
+  "4162": {
+    "name": "Tips Curvos",
+    "sizes": [
+      {
+        "size": "X50",
+        "price": 1600
+      }
+    ]
+  },
+  "4163": {
+    "name": "Tips Multicolor",
+    "sizes": [
+      {
+        "size": "X50",
+        "price": 1600
+      }
+    ]
+  },
+  "5000": {
+    "name": "Veg",
+    "sizes": [
+      {
+        "size": "200ml",
+        "price": 18500
+      }
+    ]
+  },
+  "5001": {
+    "name": "Bloom",
+    "sizes": [
+      {
+        "size": "200ml",
+        "price": 18600
+      }
+    ]
+  },
+  "5002": {
+    "name": "Base A",
+    "sizes": [
+      {
+        "size": "200ml",
+        "price": 18600
+      }
+    ]
+  },
+  "5003": {
+    "name": "Base B",
+    "sizes": [
+      {
+        "size": "200ml",
+        "price": 18600
+      }
+    ]
+  },
+  "5004": {
+    "name": "Combo pH",
+    "sizes": [
+      {
+        "size": "30ml",
+        "price": 18900
+      }
+    ]
+  },
+  "5005": {
+    "name": "Sabor Strawberry",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 1900
+      }
+    ]
+  },
+  "5006": {
+    "name": "LRC Hemp Wrap Bubblegum",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3700
+      }
+    ]
+  },
+  "5007": {
+    "name": "LRC Hemp Wrap Blueberry",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3700
+      }
+    ]
+  },
+  "5008": {
+    "name": "LRC Hemp Wrap Strawberry Shortcake",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 3700
+      }
+    ]
+  },
+  "5107": {
+    "name": "lupa sin broche",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 13300
+      }
+    ]
+  },
+  "5108": {
+    "name": "timer mecanico",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 19100
+      }
+    ]
+  },
+  "5109": {
+    "name": "red scrog",
+    "sizes": [
+      {
+        "size": "60x60",
+        "price": 8400
+      },
+      {
+        "size": "80x80",
+        "price": 9800
+      },
+      {
+        "size": "100x100",
+        "price": 11600
+      },
+      {
+        "size": "120x120",
+        "price": 13800
+      },
+      {
+        "size": "150x150",
+        "price": 9000
+      }
+    ]
+  },
+  "5110": {
+    "name": "red scrog terra",
+    "sizes": [
+      {
+        "size": "100x100",
+        "price": 26500
+      },
+      {
+        "size": "120x120",
+        "price": 35000
+      }
+    ]
+  },
+  "5111": {
+    "name": "termohigrometro",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 20200
+      }
+    ]
+  },
+  "5112": {
+    "name": "cooler",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 32900
+      }
+    ]
+  },
+  "5113": {
+    "name": "lupa con broche",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 14400
+      }
+    ]
+  },
+  "5569": {
+    "name": "Medidor pH",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 35000
+      }
+    ]
+  },
+  "5570": {
+    "name": "Medidor EC",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 24400
+      }
+    ]
+  },
+  "5571": {
+    "name": "Malla de secado",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 24400
+      }
+    ]
+  },
+  "5572": {
+    "name": "Malla de secado",
+    "sizes": [
+      {
+        "size": "1u",
+        "price": 27600
+      }
+    ]
+  }
+}

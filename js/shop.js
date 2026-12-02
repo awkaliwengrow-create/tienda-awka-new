@@ -129,6 +129,11 @@ function clearPendingPurchase() {
     localStorage.removeItem(PENDING_PURCHASE_STORAGE_KEY);
 }
 
+function getCartItemSizeIndex(item) {
+    const index = Number(String(item.cartId || '').split('-')[1]);
+    return Number.isInteger(index) && index >= 0 ? index : 0;
+}
+
 function buildOrderReference(phone) {
     return `awka-${Date.now()}-${normalizePhone(phone)}`;
 }
@@ -663,11 +668,10 @@ async function submitCheckoutProfile(event) {
             body: JSON.stringify({
                 customer,
                 reference,
-                total_amount: totalAmount,
                 items: cart.map((item) => ({
-                    title: item.selectedSize ? `${item.name} - ${item.selectedSize}` : item.name,
-                    quantity: item.quantity,
-                    unit_price: item.price
+                    id: item.id,
+                    sizeIndex: getCartItemSizeIndex(item),
+                    quantity: item.quantity
                 }))
             })
         });
@@ -834,10 +838,7 @@ async function processApprovedPurchase(referenceFromUrl) {
                 'Content-Type': 'application/json'
             },
             body: JSON.stringify({
-                reference: pendingPurchase.reference,
-                phone: pendingPurchase.phone,
-                name: pendingPurchase.name,
-                totalAmount: pendingPurchase.totalAmount
+                reference: pendingPurchase.reference
             })
         });
 
