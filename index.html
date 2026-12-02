@@ -191,7 +191,7 @@
         </div>
     </footer>
 
-    <div class="cart-sidebar" id="cartSidebar" role="dialog" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-sidebar" id="cartSidebar" role="dialog" aria-label="Carrito de compras" inert>
         <div class="cart-header">
             <h2>Tu Carrito</h2>
             <button class="close-cart" onclick="toggleCart()" aria-label="Cerrar carrito">×</button>
@@ -235,7 +235,7 @@
             nav.classList.toggle('open');
             btn.classList.toggle('open');
         }
-        
+
         document.addEventListener('DOMContentLoaded', () => {
             const featuredGrid = document.getElementById('featuredProducts');
             if (!featuredGrid) return;

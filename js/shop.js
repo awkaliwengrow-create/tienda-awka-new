@@ -517,7 +517,13 @@ function removeItem(itemId) {
 function toggleCart() {
     const sidebar = document.getElementById('cartSidebar');
     const isOpen = sidebar.classList.toggle('open');
-    sidebar.setAttribute('aria-hidden', String(!isOpen));
+    sidebar.inert = !isOpen;
+
+    if (isOpen) {
+        sidebar.querySelector('.close-cart')?.focus();
+    } else {
+        document.querySelector('.cart-button')?.focus();
+    }
 }
 
 document.addEventListener('keydown', (e) => {
